@@ -12,5 +12,6 @@ exec flock --nonblock --conflict-exit-code 0 --close "$LOCK_FILE" \
     /usr/bin/kitty \
     --class developer-widget \
     --title "Developer Dashboard" \
+    -o 'symbol_map=U+F841,U+F09B Font Awesome 7 Brands' \
     -o font_size=10 \
     /usr/bin/python "$SCRIPT_DIR/widget.py"
