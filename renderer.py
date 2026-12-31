@@ -18,6 +18,10 @@ DIVIDER = "#392B50"
 WARNING = "#E9B86B" 
 COMMIT_MESSAGE_COLOR = "#00DFFC"
 
+# Font Awesome Brands icons for the panel titles
+GIT_ICON = "\uf841"
+GITHUB_ICON = "\uf09b"
+
 # Contribution calendar colors and symbol
 CONTRIBUTION_COLORS = {
     "NONE": "#20182D",
@@ -37,7 +41,7 @@ def render_local_panel(
     summary = summarize_repositories(repositories)
 
     title = Text(
-        "LOCAL REPOSITORIES",
+        f"{GIT_ICON}  LOCAL REPOSITORIES",
         style=f"bold {LAVENDER}"
     )
 
@@ -167,7 +171,7 @@ def render_contribution_calendar(
 ) -> Group:
 
     title = Text(
-        f"CONTRIBUTION ACTIVITY · {calendar.total} contributions",
+        f"{GITHUB_ICON}  CONTRIBUTION ACTIVITY · {calendar.total} contributions",
         style=f"bold {LAVENDER}"
     )
 
@@ -235,7 +239,7 @@ def render_remote_panel(
 ) -> Group:
 
     title = Text(
-        f"GITHUB · {username}",
+        f"{GITHUB_ICON}  GITHUB · {username}",
         style=f"bold {LAVENDER}",
         no_wrap=True,
         overflow="ellipsis"
