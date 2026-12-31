@@ -1,7 +1,7 @@
 # Git & GitHub Developer Widget - a Hyprland Developer Dashboard
 
 <div align="center">
-  <img src="dashboardPreview.png" alt="Dashboard Preview on Desktop" width="900" height="auto">
+  <img src="devDashboardPreview.png" alt="Dashboard Preview on Desktop" width="900" height="auto">
 </div>
 
 A lightweight desktop widget developed in Python for monitoring local Git repositories and GitHub activity on Arch Linux with Hyprland.
